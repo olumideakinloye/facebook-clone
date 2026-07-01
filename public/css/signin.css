@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif, 'Franklin Gothic Medium';
+}
+body{
+    background-color: #203240;
+    height: 100dvh;
+    width: 100dvw;
+}
+.container{
+    height: 100dvh;
+    width: 100dvw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #203240;
+    border-radius: 28px;
+    border: 15px solid #203240;
+    color: white;
+    box-shadow: inset -5px -5px 10px -5px rgba(255, 255, 255, 0.3), -5px -5px 10px -5px rgba(255, 255, 255, 0.3), 5px 5px 10px -5px rgba(0, 0, 0, 0.3), inset 5px 5px 10px -5px rgba(0, 0, 0, 0.3);
+}
+.container p a{
+    color: white;
+    font-weight: bold;
+}
+.container p{
+    color: rgba(255, 255, 255, 0.8);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 400px;
+    align-items: center;
+    justify-content: space-evenly;
+    /* background-color: bisque; */
+}
+form input{
+    height: 25px;
+    width: 270px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    font-size: 18px;
+    padding-left: 10px;
+}
+#username{
+    width: 235px;
+}
+#email{
+    width: 235px;
+}
+#password{
+    width: 235px;
+}
+form button{
+    margin-top: 30px;
+    height: 40px;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    font-size: 18px;
+    background-color: turquoise;
+    border: none;
+    box-shadow: inset 5px 5px 15px -5px;
+}
+.section{
+    height: 40px;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    margin-top: 30px;
+    box-shadow:  -5px -5px 10px -5px rgba(255, 255, 255, 0.3), 5px 5px 10px -5px rgba(0, 0, 0, 0.3);
+}
+.section img{
+    height: 20px;
+    padding: 0 5px;
+    margin-left: 5px;
+    border-right: 2px solid turquoise;
+    
+}
+#secone{
+    position: relative;
+}
+#float{
+    height: 13px;
+    border: turquoise 1px solid ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: turquoise;
+    padding: 0 5px ;
+    border-radius: 10px;
+    background-color: #203240;
+    position: absolute;
+    top: -9px;
+    left: 20px;
+    display: none;
+}
+#sectwo{
+    position: relative;
+}
+#float2{
+    height: 13px;
+    border: turquoise 1px solid ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: turquoise;
+    padding: 0 5px ;
+    border-radius: 10px;
+    background-color: #203240;
+    position: absolute;
+    top: -9px;
+    left: 20px;
+    display: none;
+}
+#secthree{
+    position: relative;
+}
+#float3{
+    height: 13px;
+    border: turquoise 1px solid ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    color: turquoise;
+    padding: 0 5px ;
+    border-radius: 10px;
+    background-color: #203240;
+    position: absolute;
+    top: -9px;
+    left: 20px;
+    display: none;
+}
+/* @media only screen and (max-width: 700px){
+    .container{
+        height: 60vh;
+        width: 70vw;
+    }
+    .section{
+        height: 35px;
+        width: 250px;
+    }
+    #username{
+        width: 185px;
+    }
+    #email{
+        width: 185px;
+    }
+    #password{
+        width: 185px;
+    }
+    form input{
+        height: 25px;
+        width: 140px;
+        font-size: 16px;
+    }
+    form button{
+        height: 40px;
+        width: 250px;
+    }
+}
+@media only screen and (min-width: 700px){
+    .container{
+        height: 50vh;
+        width: 50vw;
+    }
+    .section{
+        height: 40px;
+        width: 300px;
+    }
+    form input{
+        height: 25px;
+        width: 190px;
+        font-size: 16px;
+    }
+    form button{
+        height: 40px;
+        width: 300px;
+    }
+}
+@media only screen and (min-width: 1000px){
+    .container{
+        height: 79vh;
+        width: 40vw;
+    }
+    .section{
+        height: 40px;
+        width: 300px;
+    }
+    form input{
+        height: 25px;
+        width: 190px;
+        font-size: 16px;
+    }
+    form button{
+        height: 40px;
+        width: 300px;
+    }
+}
+@media only screen and (min-height: 1300px){
+    .container{
+        height: 50vh;
+        width: 40vw;
+    }
+    .section{
+        height: 40px;
+        width: 300px;
+    }
+    form input{
+        height: 25px;
+        width: 190px;
+        font-size: 16px;
+    }
+    form button{
+        height: 40px;
+        width: 300px;
+    }
+} */

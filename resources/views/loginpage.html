@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-in</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Log In</h1>
+        <form class="login" name="form" action="Home.html" target="_blank" autocomplete="on">
+            <div class="section" id="sectionone">
+                <div id="login-float">user name</div>
+                <img src="IGCK7568.PNG" alt="">
+                <input type="text" name="username" id="login-username" placeholder="Enter username">
+            </div>
+            <div class="section" id="sectiontwo">
+                <div id="login-float2">create password</div>
+                <img src="BJII2106.PNG" alt="" id="login-unsee">
+                <input type="password" name="password" id="login-password" placeholder="Enter password">
+            </div>
+            <button type="submit" onclick="return validated()">Login</button>
+        </form>
+        <p>Not Regestered? <a href="Sign-in page.html">Create an account</a></p>
+    </div>
+    <script>
+        let loginPassword = document.getElementById("login-password");
+        let loginUsername = document.getElementById("login-username");
+        let sectionone = document.getElementById("sectionone");
+        let sectiontwo = document.getElementById("sectiontwo");
+        let loginFloat = document.getElementById("login-float");
+        let loginFloat2 = document.getElementById("login-float2");
+        let loginUnsee = document.getElementById("login-unsee");
+        loginUnsee.onclick = function () {
+            if (loginPassword.type == "password") {
+                loginPassword.type = "text";
+                loginUnsee.src = "QAQK8513.PNG";
+            } else {
+                loginPassword.type = "password";
+                loginUnsee.src = "BJII2106.PNG";
+            }
+        }
+        function validated() {
+            if (loginUsername.value.length < 2) {
+                sectionone.style.border = "1.5px solid turquoise";
+                loginFloat.style.display = "flex";
+                loginUsername.focus();
+                return false;
+            } else {
+                sectionone.style.border = "none";
+                loginFloat.style.display = "none";
+            }
+            if (loginPassword.value.length < 6) {
+                sectiontwo.style.border = "1.5px solid turquoise";
+                loginFloat2.style.display = "flex";
+                loginPassword.focus();
+                return false;
+            } else {
+                sectiontwo.style.border = "none";
+                loginFloat2.style.display = "none";
+                return true;
+            }
+            return 0;
+        }
+    </script>
+    <script src="signin.js"></script>
+</body>
